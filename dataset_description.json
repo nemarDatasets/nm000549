@@ -1,0 +1,34 @@
+{
+  "Name": "Prefrontal Cortex Asymmetry Modulation during Neurofeedback Training: fNIRS Dataset",
+  "BIDSVersion": "1.10.0",
+  "Version": "1.0.0",
+  "DatasetType": "derivative",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Ryosuke Hiyama",
+    "Tatsuo Hirata",
+    "Hiroki Sato"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://zenodo.org/records/15022476",
+      "DOI": "doi:10.5281/zenodo.15022476"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1109/ACCESS.2025.3552625"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "Original authors / acquisition device",
+      "Description": "HbT change values computed on board by the HOT-2000 headband neurofeedback system; 'HbT change(left/right)' have the skin blood flow component removed (upstream README_data_description.md)."
+    },
+    {
+      "Name": "nemar-digestion-framework fNIRS intake round 2 (claude-fnirs-intake2)",
+      "Description": "Format conversion of the per-session CSV exports to SNIRF; values unchanged."
+    }
+  ],
+  "EthicsApprovals": [
+    "This work involved human subjects or animals in its research. Approval of all ethical and experimental procedures and protocols was granted by the Ethics Committee of the Shibaura Institute of Technology. This study was approved by the Ethics Committee of Shibaura Institute of Technology."
+  ]
+}

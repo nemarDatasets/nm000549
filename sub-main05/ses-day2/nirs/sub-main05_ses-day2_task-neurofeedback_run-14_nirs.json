@@ -1,0 +1,13 @@
+{
+  "TaskName": "neurofeedback",
+  "SamplingFrequency": 10.0,
+  "NIRSChannelCount": 6,
+  "NIRSSourceOptodeCount": 6,
+  "NIRSDetectorOptodeCount": 6,
+  "PowerLineFrequency": "n/a",
+  "RecordingType": "continuous",
+  "RecordingDuration": 59.8,
+  "Manufacturer": "n/a",
+  "SoftwareFilters": "n/a",
+  "HardwareFilters": "n/a"
+}

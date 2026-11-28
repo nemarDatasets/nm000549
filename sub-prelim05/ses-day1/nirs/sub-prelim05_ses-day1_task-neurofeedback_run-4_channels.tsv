@@ -1,0 +1,7 @@
+name	type	source	detector	wavelength_nominal	units	status	description
+S1_D1 HbT	MISC	S1	D1	n/a	mM*mm	good	left prefrontal, skin blood flow component removed by the device
+S2_D2 HbT	MISC	S2	D2	n/a	mM*mm	good	right prefrontal, skin blood flow component removed by the device
+S3_D3 HbT	MISC	S3	D3	n/a	mM*mm	good	left prefrontal, 3 cm source-detector pair
+S4_D4 HbT	MISC	S4	D4	n/a	mM*mm	good	left prefrontal, 1 cm source-detector pair
+S5_D5 HbT	MISC	S5	D5	n/a	mM*mm	good	right prefrontal, 3 cm source-detector pair
+S6_D6 HbT	MISC	S6	D6	n/a	mM*mm	good	right prefrontal, 1 cm source-detector pair

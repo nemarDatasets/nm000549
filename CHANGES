@@ -1,0 +1,4 @@
+1.0.0 2026-11-28
+  - CSV exports converted to SNIRF; signal values unchanged.
+  - The 'Device time' column (smartphone clock) and all '#' header lines (including the headset Bluetooth address) are not copied; time is 'Headset time(sec)' shifted to start at 0.
+  - Subject labels: 'main' or 'prelim' plus the upstream ID number; sessions 'day1'/'day2'; run = session number within the day.

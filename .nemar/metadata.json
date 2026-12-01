@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Prefrontal Cortex Asymmetry Modulation during Neurofeedback Training: fNIRS Dataset",
+  "description": "This dataset contains prefrontal total-hemoglobin (HbT) changes recorded with the HOT-2000 headband fNIRS system during a laterality neurofeedback task. It includes Main and Preliminary experiments, with two days of 20 sessions per participant. The BIDS-NIRS conversion holds 560 recordings from 14 participant labels as SNIRF files, with device-computed laterality indices, pulse rate and motion sensor data kept as auxiliary channels.",
+  "methods_description": "HbT was recorded at about 10 Hz from six channels (left/right with skin blood flow removed, plus left/right 3 cm and 1 cm pairs) using the HOT-2000 headband during rest and feedback periods. The original CSV exports were converted to SNIRF with signal values unchanged.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
   "authors": {
     "Ryosuke Hiyama": {
       "orcid": "0009-0002-4303-3817",
@@ -33,6 +38,30 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "Neurofeedback",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D058765"
+    },
+    {
+      "term": "Prefrontal Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
+    },
+    {
+      "term": "prefrontal asymmetry"
+    },
+    {
+      "term": "total hemoglobin"
+    },
+    {
+      "term": "laterality"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.15022476",
@@ -55,47 +84,20 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Prefrontal Cortex Asymmetry Modulation during Neurofeedback Training: fNIRS Dataset",
-  "license": "CC-BY-4.0",
-  "dataset_type": "derivative",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
     "103 MB (561 files)"
   ],
   "formats": [
     ".json",
+    ".md",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "description": "This dataset contains prefrontal total-hemoglobin (HbT) change recorded with the HOT-2000 headband fNIRS system during a laterality neurofeedback task. It covers a Main and a Preliminary experiment, with two days of 20 sessions per participant, 560 recordings from 14 participant labels. The data were converted to SNIRF from the original CSV exports and include device-computed laterality indices, pulse rate and motion sensor channels, with rest and feedback period events.",
-  "methods_description": "Prefrontal HbT was recorded at about 10 Hz with the HOT-2000 headband neurofeedback system. Six HbT channels were recorded per session: left and right after skin blood flow removal, plus left and right 3 cm and 1 cm pairs. Rest and feedback periods were marked in the recordings. Participants completed two days of 20 sessions each. CSV exports were converted to SNIRF with signal values unchanged.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "Neurofeedback",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D058765"
-    },
-    {
-      "term": "Prefrontal Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
-    },
-    {
-      "term": "prefrontal asymmetry"
-    },
-    {
-      "term": "total hemoglobin"
-    },
-    {
-      "term": "laterality index"
-    }
-  ],
-  "source_hash": "238fb9ec420825ccd2e6afd1197d972aa3be53c85ad204495b5ec3a1b8b757ac"
+  "source_hash": "7a43ec2106e22cca6a50428bcbb52fdcf68f60931f0ac85928ac52746d740720"
 }
